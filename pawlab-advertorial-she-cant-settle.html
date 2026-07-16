@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 2:15 Habit Almost Every Dog Owner Misses</title>
+<style>
+  :root{
+    --paper:#faf7f2;
+    --ink:#1c1e22;
+    --soft-ink:#4a4e56;
+    --ice:#3d8fb0;
+    --ice-deep:#276176;
+    --sand:#e9e0d2;
+    --line:#e2dcd1;
+    --cta:#e0663c;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:19px;line-height:1.62;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:0 22px;}
+  .disclosure{
+    background:var(--sand);color:#6b6355;font-size:12px;letter-spacing:.14em;
+    text-transform:uppercase;text-align:center;padding:8px 12px;font-weight:600;
+  }
+  .eyebrow{
+    margin:34px 0 14px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--ice-deep);font-weight:700;
+  }
+  h1{
+    font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-weight:700;
+    font-size:40px;line-height:1.12;letter-spacing:-0.5px;margin:0 0 16px;
+  }
+  .dek{font-size:21px;line-height:1.5;color:var(--soft-ink);margin:0 0 26px;}
+  .byline{
+    font-size:14px;color:#8a8577;border-top:1px solid var(--line);
+    border-bottom:1px solid var(--line);padding:12px 0;margin:0 0 30px;
+  }
+  p{margin:0 0 20px;}
+  .lead{font-size:20px;}
+  h2{
+    font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:27px;
+    line-height:1.22;letter-spacing:-0.3px;margin:40px 0 16px;
+  }
+  strong{font-weight:700;}
+  em{font-style:italic;}
+  sup.cite{font-size:.62em;line-height:0;vertical-align:super;}
+  sup.cite a{color:var(--ice-deep);text-decoration:none;font-weight:700;}
+  sup.cite a:hover{text-decoration:underline;}
+
+  .lead .stamp{
+    display:inline-block;font-variant-numeric:tabular-nums;font-weight:700;
+    color:var(--ice-deep);border-left:3px solid var(--ice);padding-left:10px;margin:0 0 6px;
+  }
+  .clocklog{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:26px 0;
+  }
+  .clocklog .cap{font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:#8a8577;margin:0 0 10px;font-weight:700;}
+  .clocklog .row{display:flex;gap:14px;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line);}
+  .clocklog .row:last-child{border-bottom:0;}
+  .clocklog .t{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ice-deep);min-width:74px;}
+  .clocklog .a{color:var(--soft-ink);font-size:17px;}
+
+  .yeslist{list-style:none;padding:0;margin:22px 0;}
+  .yeslist li{
+    position:relative;padding:10px 0 10px 30px;border-bottom:1px solid var(--line);font-size:18px;
+  }
+  .yeslist li:last-child{border-bottom:0;}
+  .yeslist li::before{
+    content:"";position:absolute;left:4px;top:17px;width:9px;height:9px;border-radius:50%;
+    background:var(--ice);
+  }
+
+  .pull{
+    font-family:Georgia,serif;font-size:25px;line-height:1.32;color:var(--ice-deep);
+    border-left:4px solid var(--ice);padding:4px 0 4px 20px;margin:30px 0;font-style:italic;
+  }
+
+  .fix{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 12px;}
+  .fix h4{margin:0 0 4px;font-size:17px;}
+  .fix p{margin:0;font-size:16px;color:var(--soft-ink);}
+  .fix .x{color:#b4462e;font-weight:700;}
+
+  .tonight{
+    background:#f2f7f8;border:1px solid #cfe0e4;border-radius:14px;padding:20px 22px;margin:28px 0;
+  }
+  .tonight h4{margin:0 0 8px;font-size:18px;color:var(--ice-deep);}
+  .tonight p{margin:0;font-size:17px;color:var(--soft-ink);}
+
+  .product{
+    background:linear-gradient(180deg,#fff,#f3f7f8);border:1px solid #d6e4e8;border-radius:18px;
+    padding:26px 24px;margin:34px 0;text-align:center;
+  }
+  .product h3{font-family:Georgia,serif;font-size:24px;margin:0 0 8px;}
+  .product p{font-size:17px;color:var(--soft-ink);margin:0 0 18px;}
+  .badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 20px;}
+  .badge{background:#fff;border:1px solid #cfe0e4;color:var(--ice-deep);font-size:13px;font-weight:600;border-radius:999px;padding:6px 13px;}
+  .cta{
+    display:block;width:100%;background:var(--cta);color:#fff;text-decoration:none;text-align:center;
+    font-size:19px;font-weight:700;padding:17px 20px;border-radius:12px;box-shadow:0 6px 0 #b64f2c;
+    transition:transform .08s ease;
+  }
+  .cta:active{transform:translateY(3px);box-shadow:0 3px 0 #b64f2c;}
+  .cta-note{text-align:center;font-size:13px;color:#8a8577;margin:10px 0 0;}
+
+  .stars{color:var(--cta);letter-spacing:2px;font-size:18px;}
+  .review{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:0 0 12px;font-size:16px;}
+  .review .who{color:#8a8577;font-size:13px;margin-top:8px;}
+  .placeholder{background:#fff8ec;border:1px dashed #d8b26a;color:#8a6d33;font-size:13px;border-radius:8px;padding:8px 12px;margin:0 0 14px;}
+
+  .faq{border-top:1px solid var(--line);margin-top:38px;padding-top:10px;}
+  .faq details{border-bottom:1px solid var(--line);padding:14px 0;}
+  .faq summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;}
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";color:var(--ice);font-weight:700;}
+  .faq details[open] summary::after{content:"\2013";}
+  .faq p{margin:12px 0 0;font-size:16px;color:var(--soft-ink);}
+
+  .refs{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;}
+  .refs h4{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#8a8577;margin:0 0 12px;}
+  .refs ol{margin:0;padding-left:20px;}
+  .refs li{font-size:13.5px;line-height:1.5;color:#6b6355;margin:0 0 10px;}
+  .refs a{color:var(--ice-deep);word-break:break-word;}
+
+  .footnote{font-size:13px;line-height:1.55;color:#8a8577;border-top:1px solid var(--line);margin-top:22px;padding:18px 0 44px;}
+  .footnote strong{color:#6b6355;}
+
+  @media(max-width:520px){
+    body{font-size:18px;}h1{font-size:32px;}.dek{font-size:19px;}h2{font-size:23px;}.pull{font-size:21px;}
+  }
+</style>
+</head>
+<body>
+
+  <div class="disclosure">Advertisement</div>
+
+  <div class="wrap">
+
+    <div class="eyebrow">Dog Care &middot; Summer</div>
+    <h1>The 2:15 Habit Almost Every Dog Owner Misses</h1>
+    <p class="dek">She keeps leaving her bed for the cold bathroom tile. It looks like a quirk. Two 2025 studies suggest it may be the very first thing a dog does when she starts to get too warm.<sup class="cite"><a href="#r1">1</a></sup></p>
+    <div class="byline">By a PawLab dog owner &middot; Sponsored by PawLab</div>
+
+    <p class="lead"><span class="stamp">2:15pm</span><br>She's on the bathroom tile again.</p>
+
+    <p>I can see her from the kitchen. Flat on her side, belly pressed to the floor, in the one room with no rug and no bed. She has a soft bed twelve feet away. It cost me sixty dollars. She walks past it every time.</p>
+
+    <p>I used to think she was just being weird. Picky. A little dramatic. Then I started paying attention to <em>when</em> she did it. And it stopped looking like a quirk.</p>
+
+    <div class="clocklog">
+      <div class="cap">One ordinary afternoon</div>
+      <div class="row"><span class="t">1:50pm</span><span class="a">On her bed.</span></div>
+      <div class="row"><span class="t">2:15pm</span><span class="a">Bathroom tile.</span></div>
+      <div class="row"><span class="t">2:40pm</span><span class="a">Kitchen floor, by the back door.</span></div>
+      <div class="row"><span class="t">3:05pm</span><span class="a">Back to the tile.</span></div>
+      <div class="row"><span class="t">4:40pm</span><span class="a">Hallway. Then the tile again.</span></div>
+    </div>
+
+    <p>Up, circle, resettle. Up, circle, resettle. All afternoon. That's when it hit me. She wasn't being difficult. She was looking for something. And she couldn't find it in my house.</p>
+
+    <h2>You might already know this dog</h2>
+
+    <p>See how many of these you've seen this summer:</p>
+
+    <ul class="yeslist">
+      <li>She walks past the bed you bought and lies on the bare floor.</li>
+      <li>She has a favorite patch of tile, and she keeps going back to it.</li>
+      <li>She circles, flops down, then gets up two minutes later and moves again.</li>
+      <li>She picks the kitchen by the door, or the one cool corner of the house.</li>
+      <li>In winter she never does this. Only when it's warm out.</li>
+    </ul>
+
+    <p>If you're nodding, here's the thing: you've been reading a signal all along. You just didn't know it was one.</p>
+
+    <h2>What she's actually doing</h2>
+
+    <p>When a dog keeps getting up and hunting for a cooler spot, that behavior has a name. Vets call it <strong>behavioral thermoregulation</strong>. In plain words, she's trying to cool herself by finding a surface that pulls heat out of her body.<sup class="cite"><a href="#r1">1</a></sup></p>
+
+    <p>And it starts early. A 2025 veterinary review on heat stress in dogs lists this kind of restlessness and surface-seeking among the <strong>first, subtle signs</strong> a dog is carrying too much heat. It shows up <em>before</em> the heavy panting. Before anything looks obviously wrong.<sup class="cite"><a href="#r1">1</a></sup> Most owners see it every summer and file it under "she's just like that."</p>
+
+    <p class="pull">The moving around isn't the problem. It's the signal.</p>
+
+    <p>Once you know what it is, you can't unsee it. The spot-switching. The abandoned bed. The stretch of cold tile she keeps coming back to. She's not confused. She's doing the smartest thing available to her. She just doesn't have a good option indoors.</p>
+
+    <h2>It's not you. It's the house.</h2>
+
+    <p>For thousands of years, dogs beat the heat the same way. They dug into the dirt and pressed their bellies flat against the cool ground. The earth kept pulling heat out of them, all afternoon, for free.</p>
+
+    <p>Then we brought them inside. And we meant well. We gave them food, a soft bed, and the AC running all day. We told ourselves we gave them a better life. But without noticing, we took away the one thing that used to keep them cool: the ground.</p>
+
+    <p>So this part is worth saying plainly. If your dog can't get comfortable this summer, that's not a training problem, and it's not on you. The tools most of us reach for just don't do what we think they do.</p>
+
+    <div class="fix"><h4>The AC <span class="x">&#10007;</span></h4><p>Cools the air a few feet up. The floor and the couch she's actually lying on stay warm.</p></div>
+    <div class="fix"><h4>The fan <span class="x">&#10007;</span></h4><p>Moves warm air over her fur. Since dogs barely sweat through their skin, that breeze does little for her.<sup class="cite"><a href="#r1">1</a></sup></p></div>
+    <div class="fix"><h4>The soft bed <span class="x">&#10007;</span></h4><p>Feels cozy to us. It holds her body heat underneath her and presses it right back. That's why she leaves it.</p></div>
+    <div class="fix"><h4>The cold tile <span class="x">&#10007;</span></h4><p>Works for about ten minutes. Then it warms up to match her, and the hunt starts over.</p></div>
+
+    <h2>Why the surface matters more than the air</h2>
+
+    <p>Here's the part that surprised me most. Dogs don't shed much heat through their fur. Their coat is insulation. It <em>traps</em> heat, like a sweater she can't take off.</p>
+
+    <p>The heat leaves through the bare skin that touches the ground. The belly. The groin. The paw pads. Those spots vent heat by direct contact, straight into whatever she's lying on.<sup class="cite"><a href="#r1">1</a></sup></p>
+
+    <p>Read those two facts back to back. Her fur holds heat in. The only exit is the skin pressed against the floor. So the surface underneath her is doing the real work, not the air around her. That's why a cool room with a warm floor still leaves her pacing.</p>
+
+    <p>And she's not the only one being misread. In a 2025 survey of US dog owners, most lived where summers regularly top 80&deg;F, yet many didn't change much of anything on hot days.<sup class="cite"><a href="#r2">2</a></sup> Not because they didn't care. Because no one ever told them the everyday signs were signs at all.</p>
+
+    <h2>Why this summer, and not "someday"</h2>
+
+    <p>Heat doesn't spread evenly across the season. One 2024 study of emergency cases found that most of the year's heat-related illness clustered into a small handful of heatwave days, not the whole summer.<sup class="cite"><a href="#r3">3</a></sup></p>
+
+    <p>You've probably felt this yourself. On a mild week she's fine. Then a hot stretch rolls in, and suddenly she's up and down all afternoon, hunting for tile. Those are the days she's asking hardest for a cool surface. And those are the days most of us don't have one to give her.</p>
+
+    <div class="product">
+      <h3>PawLab Cooling Mat</h3>
+      <p>One flat pad you lay on the floor. It gives her back the cool surface indoor life took away, so she can finally settle in one place.</p>
+      <div class="badges">
+        <span class="badge">No gel</span>
+        <span class="badge">No water</span>
+        <span class="badge">No freezer</span>
+        <span class="badge">No plug</span>
+      </div>
+      <a class="cta" href="https://originalpawlab.com/products/originalpawlab-cooling-mat">Get the PawLab Cooling Mat</a>
+      <p class="cta-note">30-day money-back guarantee</p>
+    </div>
+
+    <h2>How it works (and what it isn't)</h2>
+
+    <p>The surface is a fabric called <strong>ice-silk</strong>. Tile gives up its cool in about ten minutes because it warms to match her. Ice-silk keeps drawing heat away from her body and letting it escape into the air. So the cool doesn't run out fast. It lasts through the whole rest.</p>
+
+    <p>There's nothing to charge and nothing to freeze. You lay it on the floor. She lies down. It works. It's built around how dogs actually lose heat, through the skin that touches the floor, not their coat.</p>
+
+    <p>Let's also be clear about what it isn't. It's a comfort surface, not a medical device. It doesn't replace shade, fresh water, and keeping an eye on her when it's hot. What it does is simple. It gives her a good option, so the all-afternoon hunt can stop.</p>
+
+    <p><strong>The tell that it's working:</strong> within a day or two, most dogs stop the spot-switching. They pick the mat. And they stay.</p>
+
+    <div class="tonight">
+      <h4>Try this tonight (it costs nothing)</h4>
+      <p>Next warm evening, just count. Watch how many times she gets up, circles, and moves to a new spot in one hour. Once you've seen the number, you can't un-see it. That's the exact restlessness a cool surface is meant to answer.</p>
+    </div>
+
+    <h2>What other owners noticed</h2>
+
+    <p><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> &nbsp;<strong>4.7</strong> from 3,800+ reviews</p>
+
+    <div class="placeholder">DESIGNER NOTE: replace the three quotes below with real, verified reviews before publishing.</div>
+
+    <div class="review">
+      "She used to flip between the tile and the door all day. Now she flops on the mat in the morning and I barely see her move till dinner."
+      <div class="who">Verified buyer &middot; Golden Retriever</div>
+    </div>
+    <div class="review">
+      "My Frenchie is impossible to keep comfortable in summer. This is the first thing that's kept him in one spot."
+      <div class="who">Verified buyer &middot; French Bulldog</div>
+    </div>
+    <div class="review">
+      "I didn't realize how much she was pacing until it stopped. That was the giveaway for me."
+      <div class="who">Verified buyer &middot; Senior mixed breed</div>
+    </div>
+
+    <h2>Picture the afternoon it stops</h2>
+
+    <p>It's the next hot day. You're in the kitchen again, half-expecting the usual. But she's not pacing. She found the mat this morning and she hasn't moved. Belly flat against it, back legs kicked out, fully asleep. No circling. No tile. No hunting.</p>
+
+    <p>You didn't fix a behavior. You finally answered the question she'd been asking all summer. That's the whole thing. Not a cooler house. A dog who can actually rest, because you're the one who figured out what she needed.</p>
+
+    <div class="product">
+      <h3>Give her a spot worth staying in</h3>
+      <p>The pacing stops. The tile-seeking stops. She settles.</p>
+      <a class="cta" href="https://originalpawlab.com/products/originalpawlab-cooling-mat">Get the PawLab Cooling Mat</a>
+      <p class="cta-note">30-day money-back guarantee &middot; Free shipping</p>
+    </div>
+
+    <div class="faq">
+      <details>
+        <summary>Does it need to be frozen or plugged in?</summary>
+        <p>No. The ice-silk surface works on its own through simple heat conduction. No electricity, no refrigerant, no prep. She lies down and it works.</p>
+      </details>
+      <details>
+        <summary>What if she doesn't take to it right away?</summary>
+        <p>Some dogs use it in minutes. Others take a day or two. Put it in a spot she already goes to when she's warm, like her usual tile corner or near her water bowl.</p>
+      </details>
+      <details>
+        <summary>Is it safe for puppies and senior dogs?</summary>
+        <p>Yes. No gels, no toxic compounds, no electrical parts. It's meant for calm resting, so heavy chewers should be supervised, especially the first few uses.</p>
+      </details>
+      <details>
+        <summary>Can I use it in a crate or outside?</summary>
+        <p>Yes. It's light and flexible. It folds into most crates, lays flat in a shaded outdoor spot, and moves room to room.</p>
+      </details>
+      <details>
+        <summary>Is this really for me?</summary>
+        <p>This isn't for people who think a bowl of ice water counts as summer prep. It's for owners who've watched their dog wander the house all summer and want to give her a real answer. If that's you, the 30-day guarantee means there's no risk in trying it.</p>
+      </details>
+    </div>
+
+    <div class="refs" id="refs">
+      <h4>References</h4>
+      <ol>
+        <li id="r1">Do Nascimento, P. V., et al. (2025). "Heat stress in domestic dogs: morphological and environmental risk factors for dog welfare in a warming world." <em>Frontiers in Animal Science</em>, 6. <a href="https://www.frontiersin.org/journals/animal-science/articles/10.3389/fanim.2025.1679377/full">frontiersin.org</a></li>
+        <li id="r2">Etue, A., Kogan, L. R., &amp; Brown, E. (2025). "Dog owners' perceptions and behaviors regarding extreme heat and weather events." <em>Human-Animal Interactions</em>, 13(1). <a href="https://doi.org/10.1079/hai.2025.0035">doi.org/10.1079/hai.2025.0035</a></li>
+        <li id="r3">Beard, S., Hall, E. J., Bradbury, J., Carter, A. J., Gilbert, S., &amp; O'Neill, D. G. (2024). "Epidemiology of heat-related illness in dogs under UK emergency veterinary care in 2022." <em>Veterinary Record</em>, e4153. <a href="https://doi.org/10.1002/vetr.4153">doi.org/10.1002/vetr.4153</a></li>
+      </ol>
+    </div>
+
+    <div class="footnote">
+      <p><strong>Important:</strong> The PawLab Cooling Mat is a comfort aid designed to support cooling and rest. It is not a medical device and is not intended to diagnose, treat, prevent, or cure heat stress, heatstroke, or any medical condition. It is not a sole method of cooling or heat protection. Always give your dog fresh water, shade, airflow, and supervision in hot weather. If your dog shows signs of heat stress, contact a veterinarian right away. Research is cited for education only; the authors and journals do not endorse PawLab or any product.</p>
+    </div>
+
+  </div>
+</body>
+</html>
